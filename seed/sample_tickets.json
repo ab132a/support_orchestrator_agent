@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Production API returns 401 for webhook callbacks",
+    "description": "Since today's release, all production webhook callbacks are failing with 401. Impacting all tenants using callback subscriptions. Endpoint: https://api.example.com/webhooks/order. Need urgent help.",
+    "customer_name": "Alice",
+    "customer_email": "alice@example.com",
+    "company": "Acme Corp",
+    "channel": "slack",
+    "environment": "production",
+    "product_area": "webhooks",
+    "external_ref": "CASE-9001",
+    "raw_payload": {"tenant_id": "acme-prod"}
+  },
+  {
+    "title": "客户反馈重复扣费",
+    "description": "订单 order-884422 出现两次扣费，客户希望尽快退款并补开发票。",
+    "customer_name": "张经理",
+    "customer_email": "zhang@example.cn",
+    "company": "华星科技",
+    "channel": "portal",
+    "environment": "production",
+    "product_area": "billing",
+    "external_ref": "CASE-9002",
+    "raw_payload": {"tenant_id": "huaxing-prod"}
+  }
+]

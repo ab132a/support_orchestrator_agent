@@ -1,0 +1,58 @@
+[
+  {
+    "title": "API 401/403 Authentication Failure Checklist",
+    "category": "integration",
+    "keywords": "api,401,403,token,signature,webhook,sdk,auth,key,callback",
+    "solution": "Confirm whether the API key is expired, the request signature algorithm matches the server side expectation, the callback IP is allow-listed, and the environment key pair is not mixed between staging and production.",
+    "linked_team": "Platform Integrations",
+    "source": "internal_kb"
+  },
+  {
+    "title": "Repeated Billing Charge Investigation",
+    "category": "billing",
+    "keywords": "billing,invoice,refund,charge,payment,order,deduction,duplicate",
+    "solution": "Collect the order number, payment time, amount, invoice header, and last four digits of the card if applicable. Check the payment gateway callback idempotency log and create a finance review task for duplicate deductions.",
+    "linked_team": "Finance Support",
+    "source": "internal_kb"
+  },
+  {
+    "title": "Login Failure and Verification Code Delay",
+    "category": "access",
+    "keywords": "login,password,verification,sso,auth,permission,验证码,登录,权限",
+    "solution": "Verify whether the account is locked, whether SSO metadata changed, and whether the email or SMS provider is delayed. Ask for the tenant id, username, and approximate failure time.",
+    "linked_team": "Identity & Access",
+    "source": "internal_kb"
+  },
+  {
+    "title": "Production 5xx Incident First Response",
+    "category": "bug",
+    "keywords": "500,502,error,exception,crash,white screen,release,incident,outage",
+    "solution": "Collect the affected page or API path, the first occurrence time, impacted tenant count, browser or client version, and recent deployment references. Escalate immediately if multiple tenants are affected in production.",
+    "linked_team": "Application Engineering",
+    "source": "internal_kb"
+  },
+  {
+    "title": "Latency Spike and Timeout Runbook",
+    "category": "performance",
+    "keywords": "slow,latency,timeout,performance,queue,stuck,耗时,很慢,超时",
+    "solution": "Check upstream dependency latency, database slow queries, queue backlog, and CDN or gateway error rate. If production latency affects revenue or all customers, page the oncall SRE.",
+    "linked_team": "Site Reliability",
+    "source": "internal_kb"
+  },
+  {
+    "title": "Data Export Missing Rows Troubleshooting",
+    "category": "data",
+    "keywords": "data,export,report,etl,sync,missing,duplicate,统计,导出",
+    "solution": "Confirm the report filter window, tenant scope, timezone, and ETL watermark. Compare source table counts with warehouse snapshots before resyncing.",
+    "linked_team": "Data Platform",
+    "source": "internal_kb"
+  },
+  {
+    "title": "Feature Request Intake Standard",
+    "category": "feature_request",
+    "keywords": "feature,enhancement,request,roadmap,需求,优化,希望",
+    "solution": "Capture the use case, frequency, business impact, blockers, current workaround, and whether the request is tenant specific or platform wide.",
+    "linked_team": "Product Operations",
+    "source": "internal_kb"
+  }
+]

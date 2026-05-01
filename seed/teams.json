@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Finance Support",
+    "description": "Handles billing disputes, invoices, refunds, and payment reconciliation.",
+    "skills": ["billing", "invoice", "refund", "payment gateway"],
+    "business_hours": "09:00-18:00"
+  },
+  {
+    "name": "Identity & Access",
+    "description": "Handles login, SSO, permissions, and account recovery.",
+    "skills": ["sso", "auth", "rbac", "account recovery"],
+    "business_hours": "09:00-18:00"
+  },
+  {
+    "name": "Platform Integrations",
+    "description": "Supports API, webhook, SDK, and partner system integrations.",
+    "skills": ["api", "sdk", "webhook", "oauth"],
+    "business_hours": "09:00-20:00"
+  },
+  {
+    "name": "Application Engineering",
+    "description": "Resolves product bugs, UI issues, and release regressions.",
+    "skills": ["bugfix", "frontend", "backend", "release support"],
+    "business_hours": "09:00-21:00"
+  },
+  {
+    "name": "Site Reliability",
+    "description": "Owns incidents, latency spikes, and infrastructure level availability issues.",
+    "skills": ["incident response", "latency", "capacity", "observability"],
+    "business_hours": "24x7 oncall"
+  },
+  {
+    "name": "Data Platform",
+    "description": "Owns ETL, data correctness, exports, and reporting pipelines.",
+    "skills": ["etl", "warehouse", "export", "analytics"],
+    "business_hours": "09:00-18:00"
+  },
+  {
+    "name": "Product Operations",
+    "description": "Reviews feature requests and feeds validated needs to PM and engineering.",
+    "skills": ["feature triage", "voice of customer", "roadmap"],
+    "business_hours": "09:00-18:00"
+  },
+  {
+    "name": "Customer Success",
+    "description": "Handles general account support and owns customer communication continuity.",
+    "skills": ["customer communication", "triage", "case management"],
+    "business_hours": "09:00-18:00"
+  }
+]
